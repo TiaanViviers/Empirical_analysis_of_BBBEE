@@ -1,7 +1,6 @@
 # Empirical analysis of South African B-BBEE policies
 
-This repository supports Monique van Eeden’s Stellenbosch University economics
-master’s thesis on the efficiency–equity tradeoff associated with South African
+This repository researches the efficiency–equity tradeoff associated with South African
 transformation policies.
 
 **Read the submitted report** · [PDF](report/combined.pdf) ·
